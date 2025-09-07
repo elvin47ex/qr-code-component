@@ -1,0 +1,46 @@
+*,*::before,*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    height: 100vh;
+    background-color: hsl(212, 45%, 89%);
+    font-family: 'Outfit',sans-serif;
+    font-weight: 400;
+    display: grid;
+    grid-template-columns: 1fr;
+    place-items: center;
+}
+main {
+    max-width: 375px;
+    width:100%;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 15px;
+    gap:20px;
+}
+.content {
+    text-align: center;
+    padding: 10px;
+}
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: 10px;
+}
+h1 {
+    font-weight: 700;
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+}
+p {
+    color: hsl(216, 15%, 48%);
+    font-size: 19px;
+    margin-bottom: 20px;
+}
